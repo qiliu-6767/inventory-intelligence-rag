@@ -1,0 +1,9 @@
+chromadb>=1.0
+fastapi>=0.110
+langchain>=0.2
+langchain-core>=0.2
+numpy>=1.26
+openai>=1.0
+pydantic>=2.0
+python-dotenv>=1.0
+uvicorn[standard]>=0.29

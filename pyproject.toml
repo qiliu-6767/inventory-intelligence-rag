@@ -1,0 +1,27 @@
+[project]
+name = "inventory-intelligence-rag"
+version = "0.1.0"
+description = "RAG-based inventory intelligence service using LangChain prompts, ChromaDB, and FastAPI."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "chromadb>=1.0",
+  "fastapi>=0.110",
+  "langchain>=0.2",
+  "langchain-core>=0.2",
+  "numpy>=1.26",
+  "openai>=1.0",
+  "pydantic>=2.0",
+  "python-dotenv>=1.0",
+  "uvicorn[standard]>=0.29",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+inventory-ingest = "inventory_rag.ingest:main"
+inventory-demo-query = "scripts.demo_query:main"
+
+[tool.ruff]
+line-length = 120
